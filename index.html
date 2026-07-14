@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 箱庭クラフト 1周年記念｜ロビーワールドリニューアル建築コンテスト</title>
+    <meta name="description" content="箱庭クラフト1周年記念ロビーワールドリニューアル建築コンテスト。あなたの作品でサーバーの玄関口を飾ろう。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap"></noscript>
+
+    <!-- 共通CSS -->
+    <link rel="stylesheet" href="/css/merge.css">
+    <link rel="stylesheet" href="/css/enhance.css">
+
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3890167906479164" crossorigin="anonymous"></script>
+
+    <!-- Cloudflare Web Analytics -->
+    <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "28ce4376c9c24e5e998f134f669fa47a"}'></script>
+    <!-- End Cloudflare Web Analytics -->
+
+    <!-- 共通JS -->
+    <script src="/js/include-v1.9.js" defer></script>
+    <script src="/js/day-count-v1.4.js" defer></script>
+    <script src="/js/slider-v1.0.js" defer></script>
+    <script src="/js/scroll-fade.js" defer></script>
+
+    <!-- 共通Image -->
+    <link rel="shortcut icon" href="/images/server_icon.png" type="image/png">
+
+    <!-- queryパラ取得 限定[js] -->
+    <script src="/js/query/query-google-api.js" defer></script>
+
+    <!-- ダークモード -->
+    <script src="/js/dark-mode.js" defer></script>
+    <link rel="stylesheet" href="/css/dark-mode.css">
+
+    <!--共通OGP-->
+    <meta property="og:image" content="https://hakoniwa-craft.com/images/ogp.png">
+    <meta property="og:locale" content="ja-JP">
+    <meta property="og:type" content="website">
+
+    <!--テーマカラー-->
+    <meta name="theme-color" content="#e67e22">
+    
+    <meta property="og:title" content="🏆 ロビーワールドリニューアル | 箱庭クラフト 1周年記念">
+    <meta property="og:description" content="箱庭クラフト1周年記念！ロビーワールド完全リニューアル＆建築コンテスト開催。">
+
+    <meta name="theme-color" content="#f39c12">
+
+    <!-- 独自CSS/JSファイル -->
+    <link rel="stylesheet" href="/css/1st-anniv-v1.3.css">
+    <script src="/js/1st-anniv-v1.4.js" defer></script>
+
+</head>
+
+<body class="event-body">
+
+    <!-- スクロールプログレスバー -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- ========================================= -->
+    <!-- 1周年記念演出：浮遊バナー + お祝い装飾 -->
+    <!-- ========================================= -->
+
+    <!-- 浮遊する「1st ANNIVERSARY」テキストバナー -->
+    <div class="floating-banner">
+        <span class="banner-text">🎉 1st ANNIVERSARY 🎉</span>
+    </div>
+
+    <!-- 祝賀リボン装飾（左右） -->
+    <div class="ribbon-decoration ribbon-left"></div>
+    <div class="ribbon-decoration ribbon-right"></div>
+
+    <!-- 散りばめられた「1」の装飾ドット -->
+    <div class="confetti-1">1</div>
+    <div class="confetti-1 c2">1</div>
+    <div class="confetti-1 c3">1</div>
+    <div class="confetti-1 c4">1</div>
+    <div class="confetti-1 c5">1</div>
+    <div class="confetti-1 c6">1</div>
+    <div class="confetti-1 c7">1</div>
+    <div class="confetti-1 c8">1</div>
+
+    <div id="header-placeholder"></div>
+
+    <main>
+        <!-- ヒーロー -->
+        <section class="event-hero" data-speed="0.3">
+            <div class="hero-bg-glow parallax-bg" data-speed="0.1">
+                <div class="glow"></div>
+                <div class="glow"></div>
+                <div class="glow"></div>
+                <div class="glow"></div>
+            </div>
+
+            <!-- 金のリング装飾 -->
+            <div class="gold-ring ring-1"></div>
+            <div class="gold-ring ring-2"></div>
+            <div class="gold-ring ring-3"></div>
+
+            <div class="event-hero-content parallax-content" data-speed="0.6">
+                <div class="event-badge" id="heroBadge">🎉 1周年記念</div>
+
+                <h1 class="event-title">
+                    <span class="highlight glitch-text">ロビーワールド</span><br>
+                    <span class="sub-highlight glitch-text">完全リニューアル！</span>
+                    <span class="anniversary-stamp gradient-border">1st ANNIVERSARY</span>
+                </h1>
+
+                <p class="event-subtitle">
+                    あなたの建築が、<strong>箱庭クラフト</strong>の新しい顔になる。<br>
+                    1周年を記念して、サーバーの玄関口を一新します。
+                </p>
+
+                <div class="days-counter" id="daysCounter">
+                    <div class="days-item gradient-border-item" data-count="daysCount">
+                        <span class="days-number" id="daysCount">0</span>
+                        <span class="days-label">始動からの日数</span>
+                    </div>
+                    <div class="days-item gradient-border-item" data-count="daysToAnniversary">
+                        <span class="days-number" id="daysToAnniversary">0</span>
+                        <span class="days-label">1周年まであと</span>
+                    </div>
+                    <div class="days-item anniversary-count gradient-border-item">
+                        <span class="days-number">🏆</span>
+                        <span class="days-label">あなたの挑戦を待つ</span>
+                    </div>
+                </div>
+
+                <div id="applyBtnWrapper">
+                    <a href="https://forms.gle/1GrEMmh4QzZ3QRtq5" target="_blank" rel="noopener noreferrer" class="btn-apply" id="applyBtn">
+                        📝 応募フォームはこちら
+                    </a>
+                </div>
+            </div>
+
+            <div class="event-scroll-indicator">▼ scroll</div>
+        </section>
+
+        <!-- パーティクルコンテナ -->
+        <div class="particle-container" id="particleContainer"></div>
+
+        <!-- 概要 -->
+        <section class="event-section fade-section" id="section-overview" data-speed="0.4">
+            <div class="event-container">
+                <h2 class="event-section-title">📌 <span class="title-glow">コンテスト概要</span></h2>
+                <div style="text-align: center; max-width: 750px; margin: 0 auto;">
+                    <p style="font-size: 1.15rem; line-height: 2; color: var(--text-color, #4a4a4a); font-weight: 300;">
+                        箱庭クラフト <span style="color: var(--primary-color, #e67e22); font-weight: 700;">1周年</span> を記念し、<br>
+                        サーバーの顔である <strong style="color: var(--primary-color, #e67e22);">「ロビーワールド」</strong> を一新します。<br>
+                        あなたの建築が、新しい <strong style="color: var(--primary-color, #e67e22);">箱庭クラフトの玄関口</strong> になるチャンスです！
+                    </p>
+                </div>
+                <div class="section-divider"></div>
+            </div>
+        </section>
+
+        <!-- ルール -->
+        <section class="event-section fade-section" id="section-rules" data-speed="0.4">
+            <div class="event-container">
+                <h2 class="event-section-title">🚫 <span class="title-glow">建築ルール・制限事項</span></h2>
+
+                <div class="update-banner" style="border-color: rgba(231, 76, 60, 0.15);">
+                    <span class="banner-icon">⚠️</span>
+                    <h3 style="color: #e74c3c;">負荷注意ブロック</h3>
+                    <p>
+                        ブロックエンティティ、額縁、絵画、防具立て、葉っぱ系ブロック、焚火、流体（水・マグマ）など<br>
+                        <span style="color: #e74c3c; font-weight: 700;">特に統合版プレイヤーが操作不能（クラッシュ）にならないよう</span>、配置量に十分注意してください。
+                    </p>
+                </div>
+
+                <div class="rules-grid" id="rulesGrid">
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🧱</span>
+                        <h3>バージョン指定</h3>
+                        <p>1.21.4「バニラ」で作成してください。</p>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">⚙️</span>
+                        <h3>負荷について</h3>
+                        <p>負荷は特に制限しませんが、運営側で判断するため、あまりにも負荷がかかる装飾は避けてください。</p>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">✅</span>
+                        <h3>使用可能ツール</h3>
+                        <p>WorldEdit や Axiom などの建築補助ツール（MOD）の使用は可能です。</p>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🚫</span>
+                        <h3>AI使用禁止</h3>
+                        <p>AIを利用したツール・機能の使用は一切禁止とします。</p>
+                        <span class="badge-danger">禁止</span>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🚫</span>
+                        <h3>MOD制限</h3>
+                        <p>リソースパックや、バニラに存在しないブロック・アイテムを追加するMODは禁止です。</p>
+                        <span class="badge-danger">禁止</span>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🚫</span>
+                        <h3>盗用禁止</h3>
+                        <p>他人の建築を盗用する行為は厳禁です。</p>
+                        <span class="badge-danger">禁止</span>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🔒</span>
+                        <h3>未公表作品限定</h3>
+                        <p>SNS等に投稿したことがない、<strong style="color: #f1c40f;">完全未公表の作品</strong>に限ります。</p>
+                        <span class="badge-warning">必須</span>
+                    </div>
+
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">📤</span>
+                        <h3>提出方法</h3>
+                        <p>ワールドデータを「ギガファイル便」等にアップロードし、発行されたURLを応募フォームに記載してください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 参加条件 -->
+        <section class="event-section fade-section" id="section-conditions" data-speed="0.5">
+            <div class="event-container">
+                <h2 class="event-section-title">👥 <span class="title-glow">参加条件</span></h2>
+                <div class="condition-card">
+                    <div class="rule-card fade-card">
+                        <span class="rule-icon">🎂</span>
+                        <h3>満13歳以上</h3>
+                        <p>※未成年の方は、必ず保護者（親権者）の同意を得た上でご応募ください。</p>
+                    </div>
+                </div>
+                <div class="section-divider"></div>
+            </div>
+        </section>
+
+        <!-- スケジュール -->
+        <section class="event-section fade-section" id="section-schedule" data-speed="0.5">
+            <div class="event-container">
+                <h2 class="event-section-title">📅 <span class="title-glow">スケジュール</span></h2>
+                <div style="max-width: 600px; margin: 0 auto;">
+                    <div class="timeline-event fade-item">
+                        <div class="timeline-date">📆 公開中</div>
+                        <div class="timeline-title">応募フォーム公開</div>
+                        <div class="timeline-desc">応募フォームを公開しました。</div>
+                    </div>
+                    <div class="timeline-event fade-item">
+                        <div class="timeline-date">📆 〜 2026年11月30日</div>
+                        <div class="timeline-title">応募期間</div>
+                        <div class="timeline-desc">1周年に向けて十分な制作期間を確保しています。</div>
+                    </div>
+                    <div class="timeline-event fade-item">
+                        <div class="timeline-date">📆 2026年12月1日 〜 12月15日</div>
+                        <div class="timeline-title">審査期間</div>
+                        <div class="timeline-desc">厳正なる審査を行います。</div>
+                    </div>
+                    <div class="timeline-event fade-item">
+                        <div class="timeline-date">📆 2026年12月21日</div>
+                        <div class="timeline-title">1周年記念日</div>
+                        <div class="timeline-desc">新ロビー公開・結果発表！</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 審査員 -->
+        <section class="event-section fade-section" id="section-judges" data-speed="0.6">
+            <div class="event-container">
+                <h2 class="event-section-title">⚖️ <span class="title-glow">審査員</span></h2>
+                <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 20px;">
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                            <div style="font-size: 3rem; margin-bottom: 10px;">👑</div>
+                            <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">鯖主 / 運営</h3>
+                            <p style="color: var(--text-color, #4a4a4a); font-size: 0.9rem; margin: 5px 0 0;">箱庭クラフト運営 順次追加</p>
+                        </div>
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                            <div style="font-size: 3rem; margin-bottom: 10px;">🎨</div>
+                            <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">審査員</h3>
+                            <p style="color: var(--light-text, #888888); font-size: 0.9rem; margin: 5px 0 0;">
+                                <span style="display: inline-block; background: rgba(230,126,34,0.12); color: var(--primary-color, #e67e22); padding: 2px 14px; border-radius: 20px; font-size: 0.7rem; font-weight: 700; letter-spacing: 1px;">COMING SOON</span>
+                            </p>
+                        </div>
+                    </div>
+                    <p style="margin-top: 25px; font-size: 0.85rem; color: var(--light-text, #888888);">
+                        ※ 審査員は随時更新・追加されます。
+                    </p>
+                </div>
+                <div class="section-divider"></div>
+            </div>
+        </section>
+
+        <!-- 応募 -->
+        <section class="event-section fade-section" id="apply" data-speed="0.7">
+            <div class="event-container" style="text-align: center;">
+                <h2 class="event-section-title">📝 <span class="title-glow">応募する</span></h2>
+                <p style="margin-bottom: 30px; color: var(--text-color, #4a4a4a); font-size: 1.05rem;">
+                    応募フォームを公開しました。<br>
+                    下記のボタンよりご応募ください。
+                </p>
+                <a href="https://forms.gle/1GrEMmh4QzZ3QRtq5" target="_blank" rel="noopener noreferrer" class="btn-apply" id="applyBtnMain">
+                    📝 応募フォームはこちら
+                </a>
+                <p style="margin-top: 25px; font-size: 0.85rem; color: var(--light-text, #888888);">
+                    ※ ご希望の方には、審査員より作品に対するフィードバックを行います。
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+</body>
+
+</html>
