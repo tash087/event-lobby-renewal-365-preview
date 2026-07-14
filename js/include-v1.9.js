@@ -113,7 +113,7 @@ function loadCookieUI(path) {
             if (settingsBtn) {
                 settingsBtn.onclick = (e) => {
                     e.preventDefault();
-                    window.location.href = '/pages/cookie-settings-page.html';
+                    window.location.href = '/event-lobby-renewal-365-preview/pages/cookie-settings-page.html';
                 };
             }
         }).catch(err => console.error("Cookie UI error:", err));
@@ -125,7 +125,7 @@ function setupCookieBanner() {
         // loadExternalPerformanceScripts();
     }
     if (localStorage.getItem("cookie_accepted") !== "true") {
-        loadCookieUI('/common/cookie-process.html');
+        loadCookieUI('/event-lobby-renewal-365-preview/common/cookie-process.html');
     }
 }
 
@@ -133,7 +133,7 @@ function initCookieSettingsButtons() {
     document.querySelectorAll('.ot-sdk-show-settings').forEach(btn => {
         btn.onclick = (e) => {
             e.preventDefault();
-            window.location.href = '/pages/cookie-settings-page.html';
+            window.location.href = '/event-lobby-renewal-365-preview/pages/cookie-settings-page.html';
         };
     });
 }
@@ -154,7 +154,7 @@ function onHeaderLoaded() {
 // --- 7. 実行セクション (DOMContentLoaded) ---
 document.addEventListener("DOMContentLoaded", function () {
     // ヘッダー読み込み（v2: 「箱庭クラフトとは」ナビ追加版）
-    fetch('/common/header-v2.html')
+    fetch('/event-lobby-renewal-365-preview/common/header-v2.html')
         .then(res => {
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             return res.text();
@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", function () {
         .catch(err => console.error("Header error:", err));
 
     // フッター読み込み（v1.5: 著作権表記をtash087に変更した版）
-    fetch('/common/footer-v1.5.html')
+    fetch('/event-lobby-renewal-365-preview/common/footer-v1.5.html')
         .then(res => {
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             return res.text();
