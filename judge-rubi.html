@@ -14,6 +14,17 @@
             --text-color: #4a4a4a;
             --light-text: #888888;
             --bg-color: #fdf6ee;
+            --card-bg: #ffffff;
+            --card-border: rgba(230,126,34,0.15);
+            --link-bg: #f7efe6;
+        }
+        html.dark {
+            --text-color: #e4e4e7;
+            --light-text: #a1a1aa;
+            --bg-color: #12121c;
+            --card-bg: #1e1e2e;
+            --card-border: rgba(243,156,18,0.2);
+            --link-bg: #2a2a3e;
         }
         * { box-sizing: border-box; }
         body {
@@ -25,14 +36,31 @@
             font-family: 'Zen Maru Gothic', sans-serif;
             background: var(--bg-color);
             padding: 20px;
+            transition: background 0.2s ease;
+        }
+        .dark-toggle {
+            position: fixed;
+            top: 16px;
+            right: 16px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            border: 1px solid var(--card-border);
+            background: var(--card-bg);
+            font-size: 1.2rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
         }
         .wrap { width: 100%; max-width: 360px; text-align: center; }
         .lead { font-size: 0.85rem; color: var(--light-text); margin-bottom: 20px; }
         .judge-card {
-            background: #fff;
+            background: var(--card-bg);
             border-radius: 20px;
             padding: 40px 25px;
-            border: 1px solid rgba(230,126,34,0.15);
+            border: 1px solid var(--card-border);
             box-shadow: 0 8px 24px rgba(0,0,0,0.06);
         }
         .judge-card img.avatar {
@@ -48,7 +76,7 @@
         .links { margin-top: 20px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
         .links a {
             display: inline-flex; align-items: center; gap: 6px; color: var(--text-color);
-            text-decoration: none; font-size: 0.9rem; background: #f7efe6; padding: 6px 14px; border-radius: 20px;
+            text-decoration: none; font-size: 0.9rem; background: var(--link-bg); padding: 6px 14px; border-radius: 20px;
         }
         .links img { width: 16px; height: 16px; }
         .note { margin-top: 24px; font-size: 0.8rem; color: var(--light-text); }
@@ -56,6 +84,7 @@
 </head>
 
 <body>
+    <button class="dark-toggle" id="darkToggle" aria-label="ダークモード切り替え">🌙</button>
     <div class="wrap">
         <p class="lead">🏆 箱庭クラフト 1周年記念 建築コンテスト<br>審査員掲載内容のご確認</p>
         <div class="judge-card">
@@ -68,6 +97,24 @@
         </div>
         <p class="note">この内容で公開して問題ないか、ご確認をお願いいたします。</p>
     </div>
+    <script>
+        (function () {
+            var KEY = 'hakoniwa-dark-mode';
+            var saved = localStorage.getItem(KEY);
+            var isDark = saved !== null ? saved === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+            var btn = document.getElementById('darkToggle');
+            function apply() {
+                document.documentElement.classList.toggle('dark', isDark);
+                btn.textContent = isDark ? '☀️' : '🌙';
+            }
+            apply();
+            btn.addEventListener('click', function () {
+                isDark = !isDark;
+                localStorage.setItem(KEY, isDark);
+                apply();
+            });
+        })();
+    </script>
 </body>
 
 </html>

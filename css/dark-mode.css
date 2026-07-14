@@ -883,6 +883,22 @@ header .dark-mode-toggle-btn,
     color: rgba(255, 255, 255, 0.35);
 }
 
+/* 審査員カード - ダークモード */
+.dark-mode .judge-card {
+    background: #1e1e2e !important;
+    border: 1px solid rgba(243, 156, 18, 0.2) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+}
+
+.dark-mode .judge-card p {
+    color: #d4d4d8 !important;
+}
+
+.dark-mode .judge-card a {
+    background: #2a2a3e !important;
+    color: #d4d4d8 !important;
+}
+
 .dark-mode .server-counter-box small {
     color: rgba(255, 255, 255, 0.35);
 }
