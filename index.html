@@ -288,15 +288,15 @@
                     </div>
 
                     <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0 0 15px;">🎨 審査員</h3>
-                    <div id="judges-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 30px;">
-                        <div class="judge-card fade-card" data-judge="rubi" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 30px;">
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
                             <img src="/event-lobby-renewal-365-preview/images/judges/rubi.jpg" alt="るび" loading="lazy" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid var(--primary-color, #e67e22);">
                             <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">るび</h3>
                             <p style="margin: 8px 0 0; font-size: 0.85rem;">
                                 <a href="https://x.com/mc_Rubinaru" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 5px; color: var(--light-text, #888888); text-decoration: none;"><img src="/event-lobby-renewal-365-preview/images/sns/x_icon_white.png" alt="X" style="width: 16px; height: 16px; filter: invert(0.5);"> X</a>
                             </p>
                         </div>
-                        <div class="judge-card fade-card" data-judge="yuzu" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
                             <img src="/event-lobby-renewal-365-preview/images/judges/yuzu.jpg" alt="ゆず" loading="lazy" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid var(--primary-color, #e67e22);">
                             <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">ゆず</h3>
                             <p style="margin: 8px 0 0; font-size: 0.85rem; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
@@ -305,7 +305,7 @@
                                 <a href="https://www.youtube.com/channel/UCr7FWLcFLGhOd-aWEQazSDQ" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 5px; color: var(--light-text, #888888); text-decoration: none;"><img src="/event-lobby-renewal-365-preview/images/icon_png/icon_youtube.png" alt="YouTube" style="width: 18px; height: 13px;"> YouTube</a>
                             </p>
                         </div>
-                        <div class="judge-card fade-card" data-judge="nishi5011" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
                             <img src="/event-lobby-renewal-365-preview/images/judges/nishi5011.jpg" alt="Nishi5011" loading="lazy" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid var(--primary-color, #e67e22);">
                             <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">Nishi5011</h3>
                             <p style="margin: 8px 0 0; font-size: 0.85rem; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
@@ -313,7 +313,7 @@
                                 <a href="https://nishisaba.jp/" target="_blank" rel="noopener noreferrer" style="color: var(--light-text, #888888); text-decoration: none;">🌐 Web</a>
                             </p>
                         </div>
-                        <div class="judge-card fade-card" data-judge="soju4862" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
+                        <div class="judge-card fade-card" style="background: rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; border: 1px solid rgba(230,126,34,0.1);">
                             <img src="/event-lobby-renewal-365-preview/images/judges/soju4862.jpg" alt="Soju4862" loading="lazy" style="width: 90px; height: 90px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; border: 3px solid var(--primary-color, #e67e22);">
                             <h3 style="color: var(--primary-color, #e67e22); font-size: 1.1rem; margin: 0;">Soju4862</h3>
                             <p style="margin: 8px 0 0; font-size: 0.85rem;">
@@ -348,28 +348,6 @@
     </main>
 
     <div id="footer-placeholder"></div>
-
-    <script>
-        (function () {
-            const target = new URLSearchParams(location.search).get("judge");
-            if (!target) return;
-            const cards = document.querySelectorAll("#judges-grid .judge-card");
-            let found = false;
-            cards.forEach(card => {
-                if (card.dataset.judge === target) {
-                    found = true;
-                } else {
-                    card.style.display = "none";
-                }
-            });
-            if (found) {
-                const grid = document.getElementById("judges-grid");
-                grid.style.gridTemplateColumns = "minmax(200px, 320px)";
-                grid.style.justifyContent = "center";
-                document.getElementById("section-judges")?.scrollIntoView();
-            }
-        })();
-    </script>
 
 </body>
 
